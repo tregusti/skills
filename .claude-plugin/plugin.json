@@ -1,0 +1,9 @@
+{
+  "name": "skills",
+  "version": "1.0.0",
+  "description": "Personal Claude Code skills for software development workflows",
+  "author": {
+    "name": "Glenn Jorde",
+    "email": "glenn@tregusti.com"
+  }
+}
