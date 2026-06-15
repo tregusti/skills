@@ -10,7 +10,8 @@ Personal agent skills for software development workflows.
 npx skills add tregusti/skills
 ```
 
-Supports Claude Code, Cursor, Codex, OpenCode, and many more agents via the [skills CLI](https://github.com/vercel-labs/skills).
+Supports Claude Code, Cursor, Codex, OpenCode, and many more agents via the
+[skills CLI](https://github.com/vercel-labs/skills).
 
 **Claude Code only** (via plugin system):
 
@@ -20,6 +21,6 @@ Supports Claude Code, Cursor, Codex, OpenCode, and many more agents via the [ski
 
 ## Skills
 
-| Skill | Description |
-|---|---|
-| `example` | Demonstrates the skill format |
+| Skill    | Description                                              |
+| -------- | -------------------------------------------------------- |
+| `commit` | Describes how to commit and what a commit should contain |
