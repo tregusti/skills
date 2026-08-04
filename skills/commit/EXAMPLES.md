@@ -1,8 +1,8 @@
-Commit message template and examples
+# Commit message template and examples
 
 ---
 
-Template (replace placeholders):
+## Template (replace placeholders):
 
 ```
 feat(parser): improve error recovery for malformed inputs
@@ -15,11 +15,11 @@ Testing:
 - Ran importer against fixtures/legacy/*.json
 - Verified no crash and imported 98% of records
 
-Closes #23
+Related #23
 QA: #56
 ```
 
-Example without issue tracking:
+## Example without issue tracking:
 
 ```
 fix(ui): prevent button double-click from submitting twice
@@ -31,7 +31,7 @@ Testing:
 - Manual: rapid-click submit button; verify single request
 ```
 
-Example with issue but no QA ticket:
+## Example with issue but no QA ticket:
 
 ```
 refactor(api): simplify request validation middleware
@@ -39,10 +39,38 @@ refactor(api): simplify request validation middleware
 Consolidate validation into a single middleware to reduce duplication
 and improve error messages.
 
-Closes #89
+Related #89
+```
+
+## Example with a partial fix:
+
+Same trailer, whether or not the commit concludes the issue. Say so in the body
+instead.
+
+```
+refactor(api): simplify request validation middleware
+
+Consolidate validation into a single middleware to reduce duplication
+and improve error messages. Will benefit from a follow up refactor in
+the client as well.
+
+Related #90
+```
+
+## Example with breaking change
+
+```
+feat: drop support for Node 24
+
+It is too old.
+
+Related #100
+
+BREAKING CHANGE: tooling will no longer be available in Node 24.
 ```
 
 Notes:
 
-- `Closes #NN` will typically auto-close the referenced issue on merge or push.
+- `Related #NN` links the commit to an issue without closing it. Closing is a
+  human's call — a commit never auto-closes a ticket on push.
 - `QA: #NN` indicates a separate QA issue created to validate this change.
