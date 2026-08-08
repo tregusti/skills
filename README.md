@@ -21,6 +21,7 @@ Supports Claude Code, Cursor, Codex, OpenCode, and many more agents via the
 
 ## Skills
 
-| Skill    | Description                                              |
-| -------- | -------------------------------------------------------- |
-| `commit` | Describes how to commit and what a commit should contain |
+| Skill                   | Description                                              |
+| ----------------------- | -------------------------------------------------------- |
+| `commit`                | Describes how to commit and what a commit should contain |
+| `align-markdown-tables` | Manual and automatic visual alignment of markdown tables |
