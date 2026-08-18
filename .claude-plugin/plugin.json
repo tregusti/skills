@@ -5,5 +5,6 @@
   "author": {
     "name": "Glenn Jorde",
     "email": "glenn@tregusti.com"
-  }
+  },
+  "skills": ["./skills/active/align-markdown-tables", "./skills/active/commit"]
 }

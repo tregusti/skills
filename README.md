@@ -21,7 +21,16 @@ Supports Claude Code, Cursor, Codex, OpenCode, and many more agents via the
 
 ## Skills
 
-| Skill                   | Description                                              |
-| ----------------------- | -------------------------------------------------------- |
-| `commit`                | Describes how to commit and what a commit should contain |
-| `align-markdown-tables` | Manual and automatic visual alignment of markdown tables |
+### [`commit`](skills/active/commit/SKILL.md)
+
+Describes how to commit and what a commit should contain.
+
+### [`align-markdown-tables`](skills/active/align-markdown-tables/SKILL.md)
+
+Manual and automatic visual alignment of markdown tables.
+
+## In progress
+
+Skills under `skills/in-progress/` are unfinished and deliberately not shipped —
+they are not installed, linked, or listed above. See
+[`skills/in-progress/README.md`](skills/in-progress/README.md).
