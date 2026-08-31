@@ -29,6 +29,10 @@ Describes how to commit and what a commit should contain.
 
 Manual and automatic visual alignment of markdown tables.
 
+### [`sandcastle-resume`](skills/active/sandcastle-resume/SKILL.md)
+
+Resumes a crashed sandcastle AFK run by finishing its interrupted ticket.
+
 ## In progress
 
 Skills under `skills/in-progress/` are unfinished and deliberately not shipped —
